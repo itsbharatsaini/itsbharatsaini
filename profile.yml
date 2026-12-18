@@ -1,0 +1,104 @@
+# Single source of truth for your GitHub Profile README.
+# Edit this file and push to `main` — GitHub Actions will automatically regenerate README.md.
+
+header:
+  greeting: "Hey, I am Bharat Saini 👋"
+  subtitle: "DevOps Engineer • Cloud & Infrastructure Automation • AI-Driven Workflows"
+
+about:
+  summary: >-
+    DevOps Engineer with **5+ years of experience** architecting resilient cloud
+    infrastructure, CI/CD pipelines, and reliability systems across **AWS, Azure, GCP, and OCI**.
+    Focused on **Infrastructure as Code, GitOps, DevSecOps**, and integrating **AI-driven automation**
+    into engineering workflows.
+  focus:
+    - icon: "🔭"
+      label: "Currently working on"
+      text: "Scalable cloud-native solutions, GitOps delivery, and AI-assisted DevOps tooling"
+    - icon: "👯"
+      label: "Looking to collaborate on"
+      text: "Open-source DevOps, Kubernetes automation, and developer productivity tools"
+    - icon: "🌱"
+      label: "Currently exploring"
+      text: "Platform Engineering, MLOps (Kubeflow), and intelligent self-healing systems"
+
+highlights:
+  - title: "BCSAI Assist"
+    detail: "Built a Python CLI, VS Code extension, and CI-embedded AI DevSecOps code-review gate — cutting post-merge defects by 20% and saving 5 hrs/week."
+  - title: "KubeAI"
+    detail: "Developed a Python automation tool that dynamically generates Kubernetes manifests and automates multi-cloud deployments."
+  - title: "One-Click Disaster Recovery"
+    detail: "Engineered automated Terraform/CloudFormation + AWS Backup recovery — reducing DR MTTR by ~80% (3–5 hrs to under 1 hr)."
+  - title: "Reliability & Cost Optimization"
+    detail: "Cut change failure rate by 75%, application downtime by 40% (Prometheus/Grafana), and serverless workload costs by 25% (Azure Function Apps)."
+  - title: "The Wanderer"
+    url: "https://thewanderer.web.app/?utm_source=github&utm_medium=social&utm_campaign=profile"
+    detail: "Personal travel journal and interactive route map web app showcasing mountain treks, road trips, and outdoor adventures."
+  - title: "Portfolio"
+    url: "https://itsbharatsaini.github.io/"
+    detail: "Personal DevOps engineering portfolio highlighting cloud architecture, automation projects, and experience."
+
+# Uniform badge theme shared across Tech Stack and Let's Connect
+badge_theme:
+  bg_color: "1E293B"
+  style: "flat-square"
+
+# Every tool renders with its actual icon + name in a uniform badge design.
+tech_stack:
+  - category: "Cloud & IaC"
+    items:
+      - { name: "AWS", logo: "amazonwebservices", icon_color: "FF9900" }
+      - { name: "Azure", logo: "microsoftazure", icon_color: "0078D4" }
+      - { name: "GCP", logo: "googlecloud", icon_color: "4285F4" }
+      - { name: "OCI", logo: "oracle", icon_color: "F80000" }
+      - { name: "Terraform", logo: "terraform", icon_color: "7B42BC" }
+      - { name: "CloudFormation", logo: "amazonwebservices", icon_color: "FF4F8B" }
+  - category: "Containers & K8s"
+    items:
+      - { name: "Docker", logo: "docker", icon_color: "2496ED" }
+      - { name: "Kubernetes", logo: "kubernetes", icon_color: "326CE5" }
+      - { name: "AWS EKS", logo: "amazoneks", icon_color: "FF9900" }
+      - { name: "Kubeflow", logo: "kubeflow", icon_color: "0072C6" }
+      - { name: "Velero", logo: "kubernetes", icon_color: "38BDF8" }
+  - category: "CI/CD & GitOps"
+    items:
+      - { name: "Jenkins", logo: "jenkins", icon_color: "D24939" }
+      - { name: "GitHub Actions", logo: "githubactions", icon_color: "2088FF" }
+      - { name: "ArgoCD", logo: "argo", icon_color: "EF7B4D" }
+      - { name: "Azure DevOps", logo: "azuredevops", icon_color: "0078D7" }
+      - { name: "Octopus Deploy", logo: "octopusdeploy", icon_color: "0D80D8" }
+  - category: "Observability & Scripting"
+    items:
+      - { name: "Prometheus", logo: "prometheus", icon_color: "E6522C" }
+      - { name: "Grafana", logo: "grafana", icon_color: "F46800" }
+      - { name: "Python", logo: "python", icon_color: "3776AB" }
+      - { name: "Bash", logo: "gnubash", icon_color: "4EAA25" }
+      - { name: "PowerShell", logo: "powershell", icon_color: "5391FE" }
+      - { name: "AI/ML Integration", logo: "tensorflow", icon_color: "FF6F00" }
+  - category: "OS, Data & Tools"
+    items:
+      - { name: "Linux", logo: "linux", icon_color: "FCC624" }
+      - { name: "Git", logo: "git", icon_color: "F05032" }
+      - { name: "MySQL", logo: "mysql", icon_color: "4479A1" }
+      - { name: "RabbitMQ", logo: "rabbitmq", icon_color: "FF6600" }
+
+# Add optional `url` for Credly / Oracle / Microsoft verification links.
+certifications:
+  - { name: "OCI Certified DevOps Professional", url: "" }
+  - { name: "OCI Certified Foundations Associate", url: "" }
+  - { name: "Microsoft Azure AI Fundamentals", url: "" }
+
+# Add your exact URLs below. Entries with an empty `url` are automatically skipped.
+# Each entry supports `domain` (official favicon), `icon` (direct image URL), or `adaptive_logo` (dark/light SVG).
+connect:
+  - { name: "LinkedIn", url: "https://www.linkedin.com/in/itsbharatsaini/", domain: "linkedin.com" }
+  - { name: "GitHub", url: "https://github.com/itsbharatsaini", adaptive_logo: "github" }
+  - { name: "Email", url: "mailto:itsbharatsaini@gmail.com", domain: "gmail.com" }
+  - { name: "Bharat Saini | Portfolio", url: "https://itsbharatsaini.github.io/", icon: "https://avatars.githubusercontent.com/u/41705741?v=4" }
+  - { name: "The Wanderer", url: "https://thewanderer.web.app/?utm_source=github&utm_medium=social&utm_campaign=profile", icon: "https://thewanderer.web.app/favicon/wanderer-icon.png" }
+  - { name: "Linktree", url: "https://linktr.ee/itsbharatsaini", domain: "linktr.ee" }
+  - { name: "Telegram", url: "https://t.me/itsbharatsaini", icon: "https://cdn.simpleicons.org/telegram/26A5E4" }
+  - { name: "X", url: "https://x.com/itsbharatsaini", adaptive_logo: "x" }
+  - { name: "Instagram", url: "https://instagram.com/itsbharatsaini", domain: "instagram.com" }
+  - { name: "Facebook", url: "https://facebook.com/itsbharatsaini", domain: "facebook.com" }
+  - { name: "Spotify", url: "https://open.spotify.com/user/316s5b4vjsyin4fatfx63io4gsgi?si=bd5b369eafa14b36", domain: "open.spotify.com" }
